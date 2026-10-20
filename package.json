@@ -1,0 +1,36 @@
+{
+  "name": "burn-and-claim-sdk-example",
+  "version": "0.0.0",
+  "private": true,
+  "description": "Reclaim a Solana wallet's rent from its empty token accounts with @burnandclaim/sdk: one page, forkable.",
+  "license": "MIT",
+  "repository": {
+    "type": "git",
+    "url": "git+https://github.com/aerosol-build/burn-and-claim-sdk-example.git"
+  },
+  "type": "module",
+  "engines": {
+    "node": ">=22"
+  },
+  "scripts": {
+    "dev": "next dev",
+    "build": "next build",
+    "start": "next start",
+    "typecheck": "next typegen && tsc"
+  },
+  "dependencies": {
+    "@burnandclaim/sdk": "^0.1.0",
+    "@solana/kit": "8.3.0",
+    "@solana/react": "8.3.0",
+    "@wallet-standard/react": "1.0.3",
+    "next": "16.3.8",
+    "react": "19.3.0",
+    "react-dom": "19.3.0"
+  },
+  "devDependencies": {
+    "@types/node": "24.19.0",
+    "@types/react": "19.3.0",
+    "@types/react-dom": "19.3.0",
+    "typescript": "6.0.3"
+  }
+}
